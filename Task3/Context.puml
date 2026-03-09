@@ -1,0 +1,20 @@
+@startuml
+title PropDevelopment Context Diagram
+
+top to bottom direction
+
+!includeurl https://raw.githubusercontent.com/RicardoNiepel/C4-PlantUML/master/C4_Component.puml
+
+Person(user, "User", "A user of the PropDevelopment system")
+System(PropDevelopmentSystem, "PropDevelopment System", "The control system of a warm house")
+
+System_Ext(gateApi, "Gates Service", "Smart gate openers")
+System_Ext(intercomApi, "Intercoms Service", "Smart intercom device")
+System_Ext(otherApi, "Other Services", "Other external integrations")
+
+Rel(user, PropDevelopmentSystem, "Uses the system")
+Rel(PropDevelopmentSystem,gateApi,"Interaction with an external intelligent gateway service")
+Rel(PropDevelopmentSystem,intercomApi,"Interaction with an external intercom service")
+Rel(PropDevelopmentSystem,otherApi,"Interaction with third-party services")
+
+@enduml
