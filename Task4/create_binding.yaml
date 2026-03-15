@@ -3,7 +3,7 @@ kind: ClusterRoleBinding
 metadata:
   name: cluster-read-pods
 subjects:
-  - kind: ServiceAccount
+  - kind: User
     name: tester
     namespace: kube-system
 roleRef:
@@ -16,7 +16,7 @@ kind: ClusterRoleBinding
 metadata:
   name: cluster-write-pods
 subjects:
-  - kind: ServiceAccount
+  - kind: User
     name: developer
     namespace: kube-system
 roleRef:
