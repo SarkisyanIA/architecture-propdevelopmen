@@ -1,0 +1,204 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 YaBrowser/26.3.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Страница-1" id="rYIIIgsVJgi6PfbOOT1u">
+    <mxGraphModel dx="3170" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-2" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;" value="" vertex="1">
+          <mxGeometry height="520" width="1180" x="-380" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-3" parent="HbiyRIoPIWFNhoRMq3c3-2" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="40" width="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-4" parent="HbiyRIoPIWFNhoRMq3c3-3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="Безопасность данных" vertex="1">
+          <mxGeometry height="40" width="140" as="geometry">
+            <mxRectangle height="40" width="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-5" parent="HbiyRIoPIWFNhoRMq3c3-3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="Выделенные категории данных" vertex="1">
+          <mxGeometry height="40" width="160" x="140" as="geometry">
+            <mxRectangle height="40" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-6" parent="HbiyRIoPIWFNhoRMq3c3-3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="Данные" vertex="1">
+          <mxGeometry height="40" width="150" x="300" as="geometry">
+            <mxRectangle height="40" width="150" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-7" parent="HbiyRIoPIWFNhoRMq3c3-3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="Оценка рисков" vertex="1">
+          <mxGeometry height="40" width="380" x="450" as="geometry">
+            <mxRectangle height="40" width="380" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-8" parent="HbiyRIoPIWFNhoRMq3c3-3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="Обоснование оценки" vertex="1">
+          <mxGeometry height="40" width="350" x="830" as="geometry">
+            <mxRectangle height="40" width="350" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-9" parent="HbiyRIoPIWFNhoRMq3c3-2" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="480" width="1180" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-10" parent="HbiyRIoPIWFNhoRMq3c3-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="480" width="140" as="geometry">
+            <mxRectangle height="480" width="140" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-11" parent="HbiyRIoPIWFNhoRMq3c3-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="480" width="160" x="140" as="geometry">
+            <mxRectangle height="480" width="160" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-12" parent="HbiyRIoPIWFNhoRMq3c3-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="480" width="150" x="300" as="geometry">
+            <mxRectangle height="480" width="150" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-13" parent="HbiyRIoPIWFNhoRMq3c3-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="480" width="380" x="450" as="geometry">
+            <mxRectangle height="480" width="380" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-14" parent="HbiyRIoPIWFNhoRMq3c3-9" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="480" width="350" x="830" as="geometry">
+            <mxRectangle height="480" width="350" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-340" y="480.05882352941194" as="sourcePoint" />
+            <mxPoint x="-310" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-36" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-39" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-230" y="510" />
+              <mxPoint x="-230" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Безопасность данных" vertex="1">
+          <mxGeometry height="60" width="120" x="-370" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-31" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Персональные данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-220" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-29" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-30" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-90" y="460" />
+              <mxPoint x="-90" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Внутренние данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-220" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-32" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="09E4WxdEhT2aZ_AN3sWk-1" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-90" y="630" />
+              <mxPoint x="-90" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Конфиденциальные данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-220" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Секретные данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-220" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Утечка этих данных может привести к серьёзным последствиям, включая мошенничество, а также нарушения законодательства о защите персональных данных.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="470" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-46" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Персональные данные клиентов и собственников" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-48" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Данные о недвижимости" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-52" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Финансовые данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-54" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Данные о сделках с подрядчиками(ЖКХ)" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Эти данные доступны для публичного просмотра на сайте, но внутренняя система управления ими требует защиты от несанкционированных изменений.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="470" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Эти данные могут использоваться злоумышленниками для проведения атак на инфраструктуру компании.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="470" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Утечка финансовых данных может привести к значительным убыткам и нарушениям законодательства, связанным с защитой данных платёжных карт.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="470" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-50" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Системные и технические данные" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Эти данные включают информацию, которая может оказаться ценной для конкурентов или привести к срыву договоров при их утечке.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="470" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-47" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Риск&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;значительный. Утечка персональных данных приведёт к штрафам и потере доверия клиентов.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="120" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-49" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Риск значительный. Несанкционированное изменение цен или характеристик может ввести в заблуждение клиентов и нанести ущерб репутации.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="120" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-51" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Риск значительный. Утечка системных данных облегчит кибератаки. Несанкционированный доступ к логам может скрыть следы инцидентов безопасности.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="120" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-53" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="HbiyRIoPIWFNhoRMq3c3-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Риск&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;критический. Кража финансовой информации может привести к финансовым потерям компании и клиентов.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="120" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-55" edge="1" parent="1" source="HbiyRIoPIWFNhoRMq3c3-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="HbiyRIoPIWFNhoRMq3c3-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Риск&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;значительный. Утечка данных о сотрудничестве с поставщиками может предоставить конкурентам стратегические преимущества.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="120" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="HbiyRIoPIWFNhoRMq3c3-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;br&gt;&lt;p&gt;&lt;b&gt;1. Персональные данные клиентов и собственников&lt;/b&gt;&lt;/p&gt;&lt;ul type=&quot;disc&quot;&gt;&lt;li&gt;&lt;b&gt;Описание:&lt;/b&gt; Ф. И. О., контактные данные — телефон и электронная почта, история покупок.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Классификация:&lt;/b&gt; Персональные данные — по 152-ФЗ.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Обоснование:&lt;/b&gt; Утечка этих данных может привести к серьёзным последствиям, включая мошенничество, а также нарушения законодательства о защите персональных данных.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Риск:&lt;/b&gt; значительный. Утечка персональных данных приведёт к штрафам и потере доверия клиентов.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;2. Данные о недвижимости&lt;/b&gt;&lt;/p&gt;&lt;ul type=&quot;disc&quot;&gt;&lt;li&gt;&lt;b&gt;Описание:&lt;/b&gt; Описание недвижимоси, характеристики, статус бронирования.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Классификация:&lt;/b&gt; Внутренние данные — по ISO/IEC 27001.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Обоснование:&lt;/b&gt; Эти данные доступны для публичного просмотра на сайте, но внутренняя система управления ими требует защиты от несанкционированных изменений.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Риск: &lt;/b&gt;значительный. Несанкционированное изменение цен или характеристик может ввести в заблуждение клиентов и нанести ущерб репутации.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;3. Финансовые данные&lt;/b&gt;&lt;/p&gt;&lt;ul type=&quot;disc&quot;&gt;&lt;li&gt;&lt;b&gt;Описание:&lt;/b&gt; Информация о продажах, данные о транзакциях, реквизиты платёжных карт.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Классификация:&lt;/b&gt;&amp;nbsp;Конфиденциальные данные.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Обоснование:&lt;/b&gt; Утечка финансовых данных может привести к значительным убыткам и нарушениям законодательства, связанным с защитой данных платёжных карт.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Риск: &lt;/b&gt;критический. Кража финансовой информации может привести к финансовым потерям компании и клиентов.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;4. Данные о сделках с подрядчиками (ЖКХ)&lt;/b&gt;&lt;/p&gt;&lt;ul type=&quot;disc&quot;&gt;&lt;li&gt;&lt;b&gt;Описание:&lt;/b&gt; Контракты с подрядчиками, условия сотрудничества, данные API.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Классификация:&lt;/b&gt; Конфиденциальные  данные.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Обоснование:&lt;/b&gt; Эти данные включают информацию, которая может оказаться ценной для конкурентов или привести к срыву договоров при их утечке.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Риск:&lt;/b&gt; значительный. Утечка данных о сотрудничестве с поставщиками может предоставить конкурентам стратегические преимущества.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;5. Системные и технические данные&lt;/b&gt;&lt;/p&gt;&lt;ul type=&quot;disc&quot;&gt;&lt;li&gt;&lt;b&gt;Описание:&lt;/b&gt; Журналы логирования IT-систем, данные о конфигурациях оборудования, информация о сетевой инфраструктуре.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Классификация:&lt;/b&gt; Внутренние данные — по ISO/IEC 27001.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Обоснование:&lt;/b&gt; Эти данные могут использоваться злоумышленниками для проведения атак на инфраструктуру компании.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Риск:&lt;/b&gt; значительный. Утечка системных данных облегчит кибератаки. Несанкционированный доступ к логам может скрыть следы инцидентов безопасности.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="650" width="750" x="-1300" y="225" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
